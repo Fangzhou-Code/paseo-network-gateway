@@ -1,0 +1,15 @@
+{
+  "id": "paseo-network-gateway",
+  "name": "Network Gateway",
+  "description": "Route proxy-aware HTTP(S), opt-in OpenSSH and fixed UDP destinations through shared gateways per agent.",
+  "media": ["assets/overview-en.png", "assets/routing-en.png"],
+  "translations": {
+    "zh-CN": {
+      "name": "网络网关",
+      "description": "为每个 Agent 配置 HTTP(S) 代理分流、可选的 OpenSSH 分流和固定目标 UDP 转发。",
+      "media": ["assets/overview-zh-CN.png", "assets/routing-zh-CN.png"]
+    }
+  },
+  "build": [["npm", "ci", "--omit=dev", "--ignore-scripts"]],
+  "requirements": { "paseo": ">=0.22.1" }
+}

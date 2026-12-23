@@ -1,0 +1,46 @@
+{
+  "name": "paseo-network-gateway",
+  "private": true,
+  "version": "0.5.2",
+  "description": "Route proxy-aware HTTP(S), opt-in OpenSSH and fixed UDP destinations through shared gateways per agent.",
+  "files": [
+    "paseo-plugin.json",
+    "assets/",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "index.client.ts",
+    "index.client.tsx",
+    "index.server.ts",
+    "index.server.tsx",
+    "client/",
+    "server/",
+    "shared/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "screenshots": "node scripts/screenshots.cjs",
+    "package": "node scripts/package.cjs",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.22.1",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^20.9.0",
+    "@types/react": "~19.2.0",
+    "@types/react-test-renderer": "^19.3.1",
+    "esbuild": "^0.28.2",
+    "playwright-core": "1.55.1",
+    "prettier": "^3.10.3",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-web": "0.21.2",
+    "react-test-renderer": "^19.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  },
+  "dependencies": {
+    "socks": "2.8.11"
+  }
+}
