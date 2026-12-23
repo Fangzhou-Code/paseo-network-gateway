@@ -1,0 +1,9 @@
+node_modules/
+release/
+*.zip
+*.log
+.env*
+.npmrc
+*.local
+coverage/
+test-results/
